@@ -3,21 +3,28 @@ Welcome to the SCANsat wiki, basic information on scanning methods and resource 
 ### Scanning How To
 ------------------------------------
 
-* Basic SCANsat Scans
+* [Basic SCANsat Scans][basic]
 
-* Advanced Scanning; How To Find A Good Orbit
+* [Advanced Scanning; How To Find A Good Orbit][advanced]
 
 
 
 ### Resource Scanning
 ------------------------------------
 
-* Stock Resource Scanning
+* [Stock Resource Scanning][stock]
 
-* SCANsat Resource Tools
+* [SCANsat Resource Tools][tools]
 
-* SCANsat Resource Settings
+* [SCANsat Resource Settings][settings]
 
-* SCANsat Resource Scanning
+* [SCANsat Resource Scanning][resource]
 
 
+[home]: https://github.com/S-C-A-N/SCANsat/wiki
+[basic]: https://github.com/S-C-A-N/SCANsat/wiki/Basic-SCANsat-Scans
+[advanced]: https://github.com/S-C-A-N/SCANsat/wiki/Advanced-Scanning;-How-To-Find-A-Good-Orbit
+[stock]: https://github.com/S-C-A-N/SCANsat/wiki/Stock-Resource-Scanning
+[tools]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Tools
+[settings]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Settings
+[resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Scanning
