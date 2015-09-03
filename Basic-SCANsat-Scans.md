@@ -59,8 +59,8 @@ The right-click context menus provide feedback on all scanner types, even those 
 Using these sources of feedback you can usually get a good idea of whether or not your scanning instruments are functioning well and are in an orbit within their limits.
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
-[top]: #Contents
-[1]: top-scanning-feedback
-[1a]: top-small-map
-[1b]: top-ground-tracks
-[1c]: top-context-menus
+[top]: #contents
+[1]: #top-scanning-feedback
+[1a]: #top-small-map
+[1b]: #top-ground-tracks
+[1c]: #top-context-menus
