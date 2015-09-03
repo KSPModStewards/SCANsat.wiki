@@ -14,7 +14,7 @@ Welcome to the SCANsat wiki, basic information on scanning methods and resource 
 
 * Stock Resource Scanning
 
-* SCANsat Tools
+* SCANsat Resource Tools
 
 * SCANsat Resource Settings
 
