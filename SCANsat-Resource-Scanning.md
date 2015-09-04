@@ -70,7 +70,7 @@ SCANsat provides multiple methods of displaying information recovered from resou
 [top]: #contents
 [1]: #top-scansat-resource-scanning
 [1a]: #top-scanning-basics
-[1b]: #top-resource-scanners
+[1b]: #top-scansat-resource-scanners
 [2]: #top-differences-from-stock-scanning
 [2a]: #top-stock-scanning
 [2b]: #top-scansat-scanning
