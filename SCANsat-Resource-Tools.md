@@ -58,7 +58,7 @@ If the **Disable Stock Scanning** function is selected, the high-resolution map 
 [top]: #contents
 [1]: #top-scansat-tools
 [1a]: #top-scansat-big-map
-[1b]: #top-scansat-zoommap
+[1b]: #top-scansat-zoom-map
 [1c]: #top-scansat-planetary-overlay
 [1d]: #top-scansat-instruments-window
 [1e]: #top-scansat-resource-readouts
