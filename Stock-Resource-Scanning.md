@@ -1,1 +1,101 @@
-hhh
+### Resource Scanning
+---------------------------------
+
+### Contents
+
+* [Home][home]
+
+* Stock Resource Scanning
+    * [Scanning Instruments][1]
+    * [Scanning; From Orbit to Biome][2]
+    * [Orbital Scanning][3]
+    * [Biome-Based Resource Distribution][4]
+    * [Ground Truthing][5]
+    * [High Resolution Resource Data][6]
+
+
+#### [:top:][top] Stock Resource Scanning
+
+Before we go over SCANsat's resource scanning methods we need to discuss the stock resource scanning, or really prospecting, system. Keep in mind that the following applies only to planetary resources, other types have much simpler detection and scanning methods and aren't covered by SCANsat.
+
+##### [:top:][top] Scanning Instruments
+
+There are three primary stock parts for determining where best to drill for resources.
+> ![][m700]
+
+* M700 Survey Scanner: This is the large, clamshell shaped dish; it is used for the initial orbital scanning
+
+> ![][narrow-band]
+
+* M4435 Narrow-Band Scanner: This is the hexagonal spinning detector; it is used for precise resource scanning over a limited area
+
+> ![][surface-scanning]
+
+* Surface Scanning Module: This is a small, surface-attachable part found in the science parts tab; it used for surface, or ground-truthing; it basically improves the accuracy of other resource scanning data
+
+##### [:top:][top] Scanning; From Orbit to Biome
+
+The stock system follows a basic progression starting from the M700, moving to ground-truthing (verifying orbital scans with surface-based data) on the surface, and finally using the Narrow-Band scanner's high resolution resource abundance data to find a good location for drilling.
+
+###### [:top:][top] Orbital Scanning
+
+The M700 is almost always the starting point; most of the other resource prospecting parts don't fully work until the M700 has been used to scan a celestial body.
+
+To scan a planet with the M700 a few requirements must be met
+* You must be in a nearly-polar orbit; an inclination greater than 80°
+* You must be in a stable orbit (no fly-bys or suborbital scans)
+* Your orbital periapsis and apoapsis must be within a certain limit (25km - 1500km, but differs for very large or small planets)
+* You must have a working antenna on board the vessel and enough electricity to complete the transmission
+
+When these conditions are met the scan can begin. It will take a few seconds and will transmit data back home, giving some science points. After this the planet has been scanned and all of the prospecting and scanning functions of the other parts will be unlocked. 
+
+The orbital resource overlays are also unlocked at this point. These can be activated and controlled in two ways.
+* The M700 has an orbital overlay toggle and controls within its right-click context menu; these can be used from the flight scene
+* In map mode or at the tracking station the overlays can be controlled by focusing on the planet (double click on it, or tab to it), selecting the knowledge base icon (along the middle-right of the screen) and selecting the resource to display
+* Controls are available to adjust the color scheme, overlay style, resource abundance cutoff levels, and the resource being shown if more than one is available
+
+It is important to keep in mind that the orbital overlay map is not particularly accurate. It gives a very general sense of whether and where resources are present on the planet. More accurate results require different scanners and surface data.
+
+###### [:top:][top] Biome-Based Resource Distribution
+
+Before going on with resource prospecting it's worth noting how resource distribution is determined by KSP.
+
+The resource distribution configuration progresses from global to biome-specific values. Each level specifies minimum and maximum resource concentrations, along with a few other values.
+* Global Resource: This setting specifies resource distribution for any planet and biome not given a specific definition; these are the default values
+	* Resources can be given a certain chance to appear on any given planet; anything less than 100 means that the resource might not appear on some planets
+	* The amount the resource concentrations can vary from one biome to another and within each biome can also be controlled
+* Planetary Resource: This setting specifies resource distribution for one specific planet; it can be used, for instance, to not allow any Ore on Jool
+* Biome Resource: This is the most specific setting; it specifies resource distribution within a one biome on the specified planet; it is used to set Ore concentration to 0% on Kerbin's oceans
+
+In general, without changing the stock resource configuration, most planets will end up with a few biomes that have no Ore, while others have varying concentrations. This information is what resource scanning with the M700 primarily provides.
+
+###### [:top:][top] Ground Truthing
+
+For truly accurate resource abundance results you need to land on the surface and collect data. Without collecting any surface data resource abundance data will be limited to the average amount for each biome. This applies to abundance readout in scanners' right-click context menus, the Narrow-Band scanner's high resolution map, and the planetary overlays.
+
+To collect surface data you simply land and collect data with the Surface Scanning Module, that's it. Once you collect data you will now get fully accurate resource abundance readouts for that biome. To get accurate results everywhere you will need to collect data from each biome.
+
+Collecting a full data set for each planet is generally not necessary. The resource overlay map will usually provide a good idea of the two or three best biomes for each planet. From there you can land at each of those biomes and collect data.
+
+It should be noted that, while collecting surface data does improve the accuracy of the resource overlay, it isn't by a tremendous amount. You will still need to conduct closer resource scanning to find the best location.
+
+###### [:top:][top] High Resolution Resource Data
+
+For highly accurate resource data you will need to use the M4435 Narrow-Band Scanner, the smaller, spinning, hexagonal detector. 
+
+This instrument provides two sources of data
+* The right-click context menu provides a resource abundance readout from orbit; this readout **does not** require that an orbital scan with M700 be completed before using
+* The resource map provides a localized, very accurate, image of the surface centered around the vessel's current position; this function **does** require that an orbital scan with the M700 be completed first
+
+The small resource map is the most valuable tool for finding the best location. It gives you an idea of what the planet's surface looks like, provides full resource abundance accuracy, and while mousing over the map tells you the coordinates and concentration of resources at that location.
+
+[home]: https://github.com/S-C-A-N/SCANsat/wiki
+[m700]: 
+[narrow-band]: 
+[surface-scanner]: 
+[1]: #top-scanning-instruments
+[2]: #top-scanning;-from-orbit-to-biome
+[3]: #top-orbital-scanning
+[4]: #top-biome-based-resource-distribution
+[5]: #top-ground-truthing
+[6]: #top-high-resolution-resource-data
