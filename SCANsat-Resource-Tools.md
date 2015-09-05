@@ -2,7 +2,7 @@
 
 * [Home][home]
 
-* [SCANsat Tools][1]
+* SCANsat Tools
     * [Big Map][1a]
     * [Zoom Map][1b]
     * [Planetary Overlay][1c]
@@ -26,7 +26,7 @@ The big map, found in flight, in the space center, and in the tracking station, 
 
 > ![][zoom-map]
 
-The zoom map provides a much higher quality resource overlay, similar to that found in the stock M4435 Narrow-Band Scanner's high-resolution map. Depending on your SCANsat resource settings this can show precisely where resources are found on the planet's surface and share the same mouse-over readout as the big map.
+The zoom map provides a much higher quality resource overlay, similar to that found in the stock M4435 Narrow-Band Scanner's high-resolution map. Depending on your SCANsat resource settings this can show precisely where resources are found on the planet's surface and it shares the same mouse-over readout as the big map.
 
 ##### [:top:][top] SCANsat Planetary Overlay
 
@@ -56,16 +56,15 @@ If the **Disable Stock Scanning** function is selected, the high-resolution map 
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [top]: #contents
-[1]: #top-scansat-tools
 [1a]: #top-scansat-big-map
 [1b]: #top-scansat-zoom-map
 [1c]: #top-scansat-planetary-overlay
 [1d]: #top-scansat-instruments-window
 [1e]: #top-scansat-resource-readouts
 [1f]: #top-scansat-hi-def-window
-[big-map]: 
-[zoom-map]: 
-[overlay]: 
-[instruments]: 
-[readouts]: 
-[hi-def]: 
+[big-map]: http://i.imgur.com/aPLDryt.png
+[zoom-map]: http://i.imgur.com/leAICjY.png
+[overlay]: http://i.imgur.com/gFRYYTX.png
+[instruments]: http://i.imgur.com/9SBxAQl.png
+[readouts]: http://i.imgur.com/yl41W9x.png
+[hi-def]: http://i.imgur.com/Ohpklrv.png
