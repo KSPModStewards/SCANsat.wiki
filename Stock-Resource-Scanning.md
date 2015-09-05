@@ -122,7 +122,7 @@ The small resource map is the most valuable tool for finding the best location. 
 [1]: #top-stock-resource-distribution
 [2]: #top-stock-resource-scanning
 [2a]: #top-scanning-instruments
-[2b]: #top-scanning;-from-orbit-to-biome
+[2b]: #top-scanning-from-orbit-to-biome
 [2c]: #top-orbital-scanning
 [2d]: #top-ground-truthing
 [2e]: #top-high-resolution-resource-data
