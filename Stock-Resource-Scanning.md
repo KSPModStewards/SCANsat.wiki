@@ -70,7 +70,7 @@ To scan a planet with the M700 a few requirements must be met
 * Your orbital periapsis and apoapsis must be within a certain limit (25km - 1500km, but differs for very large or small planets)
 * You must have a working antenna on board the vessel and enough electricity to complete the transmission
 
-When these conditions are met the scan can begin. It will take a few seconds and will transmit data back home, giving some science points. After this the planet has been scanned and all of the prospecting and scanning functions of the other parts will be unlocked. 
+When these conditions are met the scan can begin. It will take a few seconds and will transmit data back home, giving some science points. After this the planet has been scanned and all of the prospecting and scanning functions of the other parts will be unlocked. At this point it is not necessary to leave the scanner in orbit, all overlays and other resource scanning functions will remain unlocked with or without an M700 in orbit.
 
 > ![][stock-survey]
 
