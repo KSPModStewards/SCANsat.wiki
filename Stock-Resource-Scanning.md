@@ -95,6 +95,8 @@ Collecting a full data set for each planet is generally not necessary. The resou
 
 It should be noted that, while collecting surface data does improve the accuracy of the resource overlay, it isn't by a tremendous amount. You will still need to conduct closer resource scanning to find the best location.
 
+A minor oddity to note here is that the Surface Scanning Module has a resource abundance readout in its right-click context menu that only functions below 1km. The value given here reflects the **actual** abundance, regardless of whether the biome has been scanned, even though the readout says (x% avg) when it hasn't been scanned. The readout for the Narrow-Band Scanner **does** require that the biome has been scanned before showing the fully accurate value, though it can be used up to 500km.
+
 ###### [:top:][top] High Resolution Resource Data
 
 For highly accurate resource data you will need to use the M4435 Narrow-Band Scanner, the smaller, spinning, hexagonal detector. 
