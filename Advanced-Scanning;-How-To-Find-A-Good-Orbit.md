@@ -2,8 +2,9 @@
 
 * [Home][home]
 
-* [Orbital Overlays][1]
-* [Examples][2]
+* Advanced Scanning
+     * [Orbital Overlays][1a]
+     * [Examples][1b]
 
 
 ### Advanced Scanning; How To Find A Good Orbit
@@ -21,11 +22,11 @@ The big map orbit overlay has two functions.
 
 * The primary, and obvious, function is to show the previous and current orbital trajectory for your current vessel, in orange and blue, respectively
 	* The position of the orbital prediction over the surface of the planet reflects where the vessel will be, **when** the vessel is at that location, as opposed to the orbital lines in map mode
-	* The upper and lower extents of scanning can be seen by looking at how high/low the orbit extends (in the rectangular or PP map projections), indicating orbital inclination
+	* The upper and lower extents of scanning can be seen by looking at how high/low the orbit extends (in the rectangular or Kavrayskiy VII map projections), indicating orbital inclination
 * The secondary function is the equatorial crossing lines
-	* These little lines drawn above and below the equator are invaluable for getting into a good scanning orbit
 	* They display where your vessel will cross the equator over the next 100 orbits
 	* The direction of the lines indicates whether the vessel is crossing the equator from north to south (blue), or south to north (orange)
+	* These little lines drawn above and below the equator are invaluable for getting into a good scanning orbit
 
 #### [:top:][top] Examples
 	
@@ -33,7 +34,7 @@ A few examples of different orbits and how to setup a good scanning orbit will h
 
 > ![][bad-orbit]
 
-This example displays a very problematic orbit for scanning. The equatorial crossing lines are very closely grouped together, which means that the vessel will continuously pass over the equator at the same place, this will lead to gaps where regions of the planet never get scanned, while others get scanned repeatedly. The reasons for why this occurs can get a little complicated, but basically your orbits becomes synchronized with the planet's rotation, preventing certain regions from being scanned.
+This example displays a very problematic orbit for scanning. The equatorial crossing lines are very closely grouped together, which means that the vessel will continuously pass over the equator at the same place, this will lead to gaps where regions of the planet never get scanned, while others get scanned repeatedly. The reasons for why this occurs can get a little complicated, but basically your orbits becomes synchronized with the planet's rotation. In the example above the high-resolution scanner, which has a relatively narrow scanning width, will never completely cover the surface.
 
 > ![][good-orbit]
 
@@ -51,9 +52,9 @@ There are more advanced methods for determining the absolute best scanning orbit
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [top]: #contents
-[1]: #top-orbital-overlays
-[2]: #top-examples
-[orbit-map]: 
-[bad-orbit]: 
-[good-orbit]: 
-[change-orbit]: 
+[1a]: #top-orbital-overlays
+[1b]: #top-examples
+[orbit-map]: http://i.imgur.com/tDO0PzD.png
+[bad-orbit]: http://i.imgur.com/qeq1JLA.png
+[good-orbit]: http://i.imgur.com/ZdtQ2RK.png
+[change-orbit]: http://i.imgur.com/ZJpUHdM.gif
