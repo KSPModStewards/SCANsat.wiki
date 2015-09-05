@@ -5,16 +5,38 @@
 
 * [Home][home]
 
-* Stock Resource Scanning
-    * [Scanning Instruments][1]
-    * [Scanning; From Orbit to Biome][2]
-    * [Orbital Scanning][3]
-    * [Biome-Based Resource Distribution][4]
-    * [Ground Truthing][5]
-    * [High Resolution Resource Data][6]
+* [Stock Resource Distribution][1]
+* [Stock Resource Scanning][2]
+    * [Scanning Instruments][2a]
+    * [Scanning; From Orbit to Biome][2b]
+    * [Orbital Scanning][2c]
+    * [Ground Truthing][2d]
+    * [High Resolution Resource Data][2e]
+
+#### [:top:][top] Stock Resource Distribution
+----------------------------------
+
+Before going on with resource prospecting it's worth noting how resource distribution is handled by KSP.
+
+Planetary resources use a biome-based distribution model. 
+* Each biome is assigned an average resource concentration value
+      * That value remains consistent across all instances of that biome on any planet
+      * Within each biome resource concentration can vary in a procedural manner
+* Generally, the resource concentration variance within a biome is relatively small
+* The variance between biomes can vary significantly depending on the global minimum and maximum resource concentration values.
+
+The resource distribution model progresses from global, to planetary, to biome-specific values. Each level specifies minimum and maximum resource concentrations, along with a few other values.
+* Global Resource: This setting specifies resource distribution for any planet and biome not given a specific definition; these are the default values
+	* Resources can be given a certain chance to appear on any given planet; anything less than 100 means that the resource might not appear on some planets
+	* The amount the resource concentrations can vary from one biome to another and within each biome can also be controlled
+* Planetary Resource: This setting specifies resource distribution for one specific planet; it can be used, for instance, to not allow any Ore on Jool
+* Biome Resource: This is the most specific setting; it specifies resource distribution within a one biome on the specified planet; it is used to set the Ore concentration to 0% on Kerbin's oceans
+
+In general, without changing the stock resource configuration, most planets will end up with a few biomes that have no Ore, while others have varying concentrations.
 
 
 #### [:top:][top] Stock Resource Scanning
+-----------------------------------
 
 Before we go over SCANsat's resource scanning methods we need to discuss the stock resource scanning, or really prospecting, system. Keep in mind that the following applies only to planetary resources, other types have much simpler detection and scanning methods and aren't covered by SCANsat.
 
@@ -29,11 +51,12 @@ There are three primary stock parts for determining where best to drill for reso
 
 * M4435 Narrow-Band Scanner: This is the hexagonal spinning detector; it is used for precise resource scanning over a limited area
 
-> ![][surface-scanning]
+> ![][surface-scanner]
 
 * Surface Scanning Module: This is a small, surface-attachable part found in the science parts tab; it used for surface, or ground-truthing; it basically improves the accuracy of other resource scanning data
 
 ##### [:top:][top] Scanning; From Orbit to Biome
+-----------------------------
 
 The stock system follows a basic progression starting from the M700, moving to ground-truthing (verifying orbital scans with surface-based data) on the surface, and finally using the Narrow-Band scanner's high resolution resource abundance data to find a good location for drilling.
 
@@ -49,31 +72,24 @@ To scan a planet with the M700 a few requirements must be met
 
 When these conditions are met the scan can begin. It will take a few seconds and will transmit data back home, giving some science points. After this the planet has been scanned and all of the prospecting and scanning functions of the other parts will be unlocked. 
 
+> ![][stock-survey]
+
 The orbital resource overlays are also unlocked at this point. These can be activated and controlled in two ways.
 * The M700 has an orbital overlay toggle and controls within its right-click context menu; these can be used from the flight scene
 * In map mode or at the tracking station the overlays can be controlled by focusing on the planet (double click on it, or tab to it), selecting the knowledge base icon (along the middle-right of the screen) and selecting the resource to display
 * Controls are available to adjust the color scheme, overlay style, resource abundance cutoff levels, and the resource being shown if more than one is available
 
+> ![][stock-overlay]
+
 It is important to keep in mind that the orbital overlay map is not particularly accurate. It gives a very general sense of whether and where resources are present on the planet. More accurate results require different scanners and surface data.
-
-###### [:top:][top] Biome-Based Resource Distribution
-
-Before going on with resource prospecting it's worth noting how resource distribution is determined by KSP.
-
-The resource distribution configuration progresses from global to biome-specific values. Each level specifies minimum and maximum resource concentrations, along with a few other values.
-* Global Resource: This setting specifies resource distribution for any planet and biome not given a specific definition; these are the default values
-	* Resources can be given a certain chance to appear on any given planet; anything less than 100 means that the resource might not appear on some planets
-	* The amount the resource concentrations can vary from one biome to another and within each biome can also be controlled
-* Planetary Resource: This setting specifies resource distribution for one specific planet; it can be used, for instance, to not allow any Ore on Jool
-* Biome Resource: This is the most specific setting; it specifies resource distribution within a one biome on the specified planet; it is used to set Ore concentration to 0% on Kerbin's oceans
-
-In general, without changing the stock resource configuration, most planets will end up with a few biomes that have no Ore, while others have varying concentrations. This information is what resource scanning with the M700 primarily provides.
 
 ###### [:top:][top] Ground Truthing
 
 For truly accurate resource abundance results you need to land on the surface and collect data. Without collecting any surface data resource abundance data will be limited to the average amount for each biome. This applies to abundance readout in scanners' right-click context menus, the Narrow-Band scanner's high resolution map, and the planetary overlays.
 
 To collect surface data you simply land and collect data with the Surface Scanning Module, that's it. Once you collect data you will now get fully accurate resource abundance readouts for that biome. To get accurate results everywhere you will need to collect data from each biome.
+
+> ![][biome-scan]
 
 Collecting a full data set for each planet is generally not necessary. The resource overlay map will usually provide a good idea of the two or three best biomes for each planet. From there you can land at each of those biomes and collect data.
 
@@ -87,16 +103,24 @@ This instrument provides two sources of data
 * The right-click context menu provides a resource abundance readout from orbit; this readout **does not** require that an orbital scan with M700 be completed before using
 * The resource map provides a localized, very accurate, image of the surface centered around the vessel's current position; this function **does** require that an orbital scan with the M700 be completed first
 
+> ![][narrow-band-gui]   ![][hi-def-map]
+
 The small resource map is the most valuable tool for finding the best location. It gives you an idea of what the planet's surface looks like, provides full resource abundance accuracy, and while mousing over the map tells you the coordinates and concentration of resources at that location.
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
-[m700]: 
-[narrow-band]: 
-[surface-scanner]: 
+[m700]: http://i.imgur.com/uDPQ9qB.png
+[narrow-band]: http://i.imgur.com/o5ttjLF.png
+[surface-scanner]: http://i.imgur.com/CRSfUgo.png
+[stock-survey]: http://i.imgur.com/tC0S5Kp.gif
+[stock-overlay]: http://i.imgur.com/PuftUkW.gif
+[biome-scan]: http://i.imgur.com/Eb141rg.gif
+[narrow-band-gui]: http://i.imgur.com/PVeJoX4.gif
+[hi-def-map]: http://i.imgur.com/rWtyLj9.png
 [top]: #contents
-[1]: #top-scanning-instruments
-[2]: #top-scanning;-from-orbit-to-biome
-[3]: #top-orbital-scanning
-[4]: #top-biome-based-resource-distribution
-[5]: #top-ground-truthing
-[6]: #top-high-resolution-resource-data
+[1]: #top-stock-resource-distribution
+[2]: #top-stock-resource-scanning
+[2a]: #top-scanning-instruments
+[2b]: #top-scanning;-from-orbit-to-biome
+[2c]: #top-orbital-scanning
+[2d]: #top-ground-truthing
+[2e]: #top-high-resolution-resource-data
