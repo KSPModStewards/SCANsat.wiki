@@ -3,8 +3,11 @@
 * [Home][home]
 
 * Advanced Scanning
-     * [Orbital Overlays][1a]
-     * [Examples][1b]
+     * [Orbital Overlays][1]
+     * [Examples][2]
+           * [Bad Orbit][2a]
+           * [Good Orbit][2b]
+           * [Bad To Good Orbit][2c]
 
 
 ### Advanced Scanning; How To Find A Good Orbit
@@ -32,15 +35,21 @@ The big map orbit overlay has two functions.
 	
 A few examples of different orbits and how to setup a good scanning orbit will help to understand this feature.
 
+##### [:top:][top] Bad Orbit
+
 > ![][bad-orbit]
 
 This example displays a very problematic orbit for scanning. The equatorial crossing lines are very closely grouped together, which means that the vessel will continuously pass over the equator at the same place, this will lead to gaps where regions of the planet never get scanned, while others get scanned repeatedly. The reasons for why this occurs can get a little complicated, but basically your orbits becomes synchronized with the planet's rotation. In the example above the high-resolution scanner, which has a relatively narrow scanning width, will never completely cover the surface.
+
+##### [:top:][top] Good Orbit
 
 > ![][good-orbit]
 
 This example shows a good scanning orbit. The equatorial crossing lines are evenly spaced and span the width of the planet. This means that within 100 or so orbits a complete map of the surface should be obtained. 
 
 On slowly rotating planets (ie Moho, Bop, ect...) it can require much more than 100 orbits to scan the entire surface. In this case you should still try to get the equatorial crossing as evenly spaced as possible, there will just be large gaps separating each grouping of crossings.
+
+##### [:top:][top] From Bad to Good Orbit
 
 > ![][change-orbit]
 
@@ -52,8 +61,11 @@ There are more advanced methods for determining the absolute best scanning orbit
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [top]: #contents
-[1a]: #top-orbital-overlays
-[1b]: #top-examples
+[1]: #top-orbital-overlays
+[2]: #top-examples
+[2a]: #top-bad-orbit
+[2b]: #top-good-orbit
+[2c]: #top-from-bad-to-good-orbit
 [orbit-map]: http://i.imgur.com/tDO0PzD.png
 [bad-orbit]: http://i.imgur.com/qeq1JLA.png
 [good-orbit]: http://i.imgur.com/ZdtQ2RK.png
