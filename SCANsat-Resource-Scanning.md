@@ -96,7 +96,7 @@ Depending on SCANsat settings the surface biome scanning behavior is no differen
      * It has adjustable quality settings through config files in the GameData folder
 * SCANsat overlays
      * The SCANsat planetary overlay displays any resource scanning data; it does not require a full scan or any particular resource scanner to function
-     * It provides a roughly equivalent resource display at the default settings
+     * It provides a resource display that is roughly equivalent to the stock overlay at the default quality settings
      * Several options are available for changing resource concentration cutoff values and color settings, but they are not as easily accessible as the stock controls
      * In game overlay settings allow for easy adjustment of the quality and accuracy of the overlay
      * Mouse-over tooltips are available in map mode; these give information about the location under the mouse cursor; the resource concentration display is dependent on SCANsat resource settings
