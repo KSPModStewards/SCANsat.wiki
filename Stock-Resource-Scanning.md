@@ -78,6 +78,10 @@ The orbital resource overlays are also unlocked at this point. These can be acti
 * The M700 has an orbital overlay toggle and controls within its right-click context menu; these can be used from the flight scene
 * In map mode or at the tracking station the overlays can be controlled by focusing on the planet (double click on it, or tab to it), selecting the knowledge base icon (along the middle-right of the screen) and selecting the resource to display
 * Controls are available to adjust the color scheme, overlay style, resource abundance cutoff levels, and the resource being shown if more than one is available
+     * The resource cutoff level is adjustable in steps of 10% from 0-100%
+     * This cutoff level **does not** directly correlate to resource abundance
+     * The 0-100% value is a percentage of the the maximum resource abundance for that planet
+     * So if a planet has a max Ore abundance of 15%, a 30% cutoff will show anything above 4.5% Ore
 
 > ![][stock-overlay]
 
