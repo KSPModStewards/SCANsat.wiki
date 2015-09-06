@@ -79,7 +79,7 @@ There are two basic resource scanners, both use Module Manager to add the requir
           * Anomaly locations
           * Location, terrain, slope, biome, and resource concentration readouts
 
-###### [:top:][top] Surface Scanner Module
+###### [:top:][top] Surface Scanning Module
 
 Depending on SCANsat settings the surface biome scanning behavior is no different from stock scanning. This can be disabled to give fully accurate resource concentration data without any surface scanning.
 
@@ -136,7 +136,7 @@ Depending on SCANsat settings the surface biome scanning behavior is no differen
 [2a1]: #top-m700-survey-scanner
 [2a2]: #top-m4435-narrow-band-scanner
 [2a3]: #top-surface-scanning-module
-[2b]: #top-resource-information-display
+[2b]: #top-information-display
 [2b1]: #top-planetary-overlay
 [2b2]: #top-high-accuracy-maps
 [2b3]: #top-other-resource-information-displays
