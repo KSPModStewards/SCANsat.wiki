@@ -108,6 +108,7 @@ For highly accurate resource data you will need to use the M4435 Narrow-Band Sca
 This instrument provides two sources of data
 * The right-click context menu provides a resource abundance readout from orbit; this readout **does not** require that an orbital scan with M700 be completed before using
 * The resource map provides a localized, very accurate, image of the surface centered around the vessel's current position; this function **does** require that an orbital scan with the M700 be completed first
+* It is important to note that there is no way to store images from the narrow-band resource map aside from manually writing down coordinates or taking a screenshot; there is no way to access scans from anywhere other than the current vessel position
 
 > ![][narrow-band-gui]   ![][hi-def-map]
 
