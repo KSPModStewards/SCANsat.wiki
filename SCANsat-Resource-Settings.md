@@ -63,6 +63,7 @@ When stock resource scanning is disabled this option to control the stock resour
 * A check will be performed whenever there is a scene change or a reload
       * Force a check by putting in a new value and pushing the Set button
       * A reload may be required for the scan to take effect
+
 #### [:top:][top] Other Settings
 ------------------------------
 
