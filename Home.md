@@ -21,6 +21,12 @@ Welcome to the SCANsat wiki, basic information on scanning methods and resource 
 * [SCANsat Resource Scanning][resource]
 
 
+### Localization
+-------------------------------------
+
+* [SCANsat Localization File][localization]
+
+
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [basic]: https://github.com/S-C-A-N/SCANsat/wiki/Basic-SCANsat-Scans
 [advanced]: https://github.com/S-C-A-N/SCANsat/wiki/Advanced-Scanning;-How-To-Find-A-Good-Orbit
@@ -28,3 +34,4 @@ Welcome to the SCANsat wiki, basic information on scanning methods and resource 
 [tools]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Tools
 [settings]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Settings
 [resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Scanning
+[localization]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Localization-File
