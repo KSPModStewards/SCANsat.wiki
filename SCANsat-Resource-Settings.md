@@ -18,7 +18,7 @@
 
 > ![][settings]
 
-SCANsat provides multiple options for resource scanning that can complement, simplify, or replace stock scanning systems.
+SCANsat provides multiple options for resource scanning that can complement, simplify, or replace stock scanning systems. Also note that there is an in-game help option for this window (along the standard settings window and the color configuration window); activate it by clicking the ? icon in the top-right corner.
 
 There are four primary options:
 
