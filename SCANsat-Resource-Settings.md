@@ -7,6 +7,7 @@
     * [Instant Scan][1b]
     * [Requires Narrow Band][1c]
     * [Disable Stock Scanning][1d]
+    * [Stock Scan Threshold][1e]
 * [Other Resource Settings][2]
     * [Resource Data Resets][2a]
     * [Map Quality][2b]
@@ -52,6 +53,16 @@ This is the most far reaching option. When toggled on several stock functions ar
       * The resource abundance displays in the right-click context menu of the narrow-band scanner and surface scanning module are replaced by SCANsat modules; these require that an area be scanned from orbit before showing any values
 * The ground truthing function of the surface scanning module is unaffected
 
+##### [:top:][top] Stock Scan Threshold
+
+When stock resource scanning is disabled this option to control the stock resource scan will appear.
+
+* The percentage shown is a threshold value for the SCANsat M700 resource scan
+* When this level is reached the stock resource scan will be performed automatically
+* The text box can be used to enter a new value for the threshold
+* A check will be performed whenever there is a scene change or a reload
+      * Force a check by putting in a new value and pushing the Set button
+      * A reload may be required for the scan to take effect
 #### [:top:][top] Other Settings
 ------------------------------
 
@@ -83,6 +94,7 @@ Several map quality settings are available at the bottom of the window.
 [1b]: #top-instant-resource-scan
 [1c]: #top-requires-narrow-band-scanner
 [1d]: #top-disable-stock-scanning
+[1e]: #top-stock-scan-threshold
 [2]: #top-other-settings
 [2a]: #top-resource-data-resets
 [2b]: #top-map-quality
