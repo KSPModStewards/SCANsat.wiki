@@ -58,6 +58,7 @@ This is the most far reaching option. When toggled on several stock functions ar
 When stock resource scanning is disabled this option to control the stock resource scan will appear.
 
 * The percentage shown is a threshold value for the SCANsat M700 resource scan
+* This function can be disabled to prevent all stock resource scans
 * When this level is reached the stock resource scan will be performed automatically
 * The text box can be used to enter a new value for the threshold
 * A check will be performed whenever there is a scene change or a reload
