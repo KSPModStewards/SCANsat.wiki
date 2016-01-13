@@ -4,7 +4,7 @@
 
 * [SCANsat Resource Config][1]
 * [Creating New Resource Definition[2]
-
+* [Adding New Resource Scanner Modules][3]
 
 #### [:top:][top] SCANsat Resource Config
 ----------------------------------
@@ -28,10 +28,69 @@ Additionally, there are several SCANtype values reserved for internal use that a
 #### [:top:][top] Creating New Resource Definition
 ----------------------------------
 
+Adding a new resource for SCANsat to recognize is as simple as adding a new config node with that resource's name (this must match exactly) and a valid SCANtype number. As long as a stock, planetary (oceanic, atmospheric, and interplanetary resources are not supported by SCANsat) resource is located when KSP starts up SCANsat will accept the new definition.
 
+#### [:top:][top] Adding New Resource Scanner Modules
+----------------------------------
 
+Once you have added a new resource definition you'll need a SCANsat resource scanner module on a new or existing part before you can actually start scanning.
+
+The GameData/SCANsat/MM_Parts folder has a file called SCANsat_Resource_Scanner.cfg. In it are the Module Manager configs for adding SCANsat resource scanners for the stock and Community Resource Pack resources.
+
+There are two Part Modules that need to be added for full SCANsat functionality.
+
+     @PART[OrbitalScanner]:FOR[SCANsat]
+        MODULE
+	{
+		name = ModuleSCANresourceScanner
+		sensorType = 256
+		fov = 3
+		min_alt = 10000
+		max_alt = 500000
+		best_alt = 150000
+		scanName = Ore Scan
+		power = 0.4
+	}
+
+This module adds the actual scanning function to an existing part. The same module could be added directly to a part's config file without using the Module Manager section.
+
+* The @PART[] field at the top specifies which part the module should be added to, change the value in the brackets to the part you are interested in (note that you must use the actual part name, not the in-game title)
+* The name field must match the name of your planetary resource, the same as the SCANSATt_SENSOR config
+* The sensorType field again must match the SCANtype value used in your SCANSAT_SENSOR config
+* The following fields allow for modifying the minimum, maximum, and ideal scanning altitudes (in meters), as well as the scanning swath width, power usage (in EC per second) and the in-game title for the SCANsat start and stop button.
+
+Something to note is that the sensorType value is a bitmask; this means that multiple values can be combined into one sensor, rather than creating a new sensor for each resource. This can be seen in the MKS_Antenna config in the same file. It uses a sensorType of 107648, there is no matching SCANtype value (and this isn't a power of 2). Instead this is a combination of five resources. To calculate the combined value for a new sensorType simply add the SCANtype values for all of the desired resource types (the MKS_Antenna uses 128 + 1024 + 8192 + 32768 + 65536).
+
+If you want to modify an existing SCANsat resource scanner, rather than adding your own module, you can modify only the sensorType field using Module Manager (you should make sure that your MM config is set to run after the default SCANsat MM configs, adding :AFTER[SCANsat], instead of :FOR[SCANsat] to the end of the first line should accomplish that).
+
+That config would look like (this would add a Metallic Ore scan to the default Ore scan; 128 + 256):
+
+      @PART[OrbitalScanner]:AFTER[SCANsat]
+      {
+	  @MODULE[ModuleSCANresourceScanner]
+	  {
+                @sensorType = 384
+          }
+      }
+
+You might also want to change the scanName field.
+
+The other required Part Module is the resource display module:
+
+    @PART[OrbitalScanner]:FOR[SCANsat]
+    {
+	MODULE
+	{
+		name = SCANresourceDisplay
+		sensorType = 256
+		ResourceName = Ore
+	}
+    }
+
+The rules about the ResourceName and sensorType fields matching the SCANSAT_SENSOR config are the same as above. The only difference here is that you can't combine modules, each resource requires a separate module on each part. The purpose of this module is only for displaying the resource concentration at your vessel's current location in the part's right-click menu. It doesn't affect standard SCANsat scanning methods.
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [top]: #contents
 [1]: #top-scansat-resource-config
 [2]: #top-creating-new-resource-definition
+[3]: #top-adding-new-resource-scanner-modules
