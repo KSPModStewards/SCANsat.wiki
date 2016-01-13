@@ -96,9 +96,12 @@ The rules about the ResourceName and sensorType fields matching the SCANSAT_SENS
 #### [:top:][top] Editing Resource Properties
 --------------------------------------
 
+Resource properties, such as the display colors, and resource concentration cutoff values for each planet can be modified in-game using the Resource tab of the [SCANsat Color Management Window][color-management].
+
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [top]: #contents
 [1]: #top-scansat-resource-config
 [2]: #top-creating-new-resource-definition
 [3]: #top-adding-new-resource-scanner-modules
 [4]: #top-editing-resource-properties
+[color-management]: https://github.com/S-C-A-N/SCANsat#top-12c-resource-colors-and-options
