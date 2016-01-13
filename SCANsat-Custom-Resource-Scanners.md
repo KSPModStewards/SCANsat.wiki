@@ -55,7 +55,7 @@ There are two Part Modules that need to be added for full SCANsat functionality.
 This module adds the actual scanning function to an existing part. The same module could be added directly to a part's config file without using the Module Manager section.
 
 * The @PART[] field at the top specifies which part the module should be added to, change the value in the brackets to the part you are interested in (note that you must use the actual part name, not the in-game title)
-* The name field must match the name of your planetary resource, the same as the SCANSATt_SENSOR config
+* The name field must match the name of your planetary resource, the same as the SCANSAT_SENSOR config
 * The sensorType field again must match the SCANtype value used in your SCANSAT_SENSOR config
 * The following fields allow for modifying the minimum, maximum, and ideal scanning altitudes (in meters), as well as the scanning swath width, power usage (in EC per second) and the in-game title for the SCANsat start and stop button.
 
