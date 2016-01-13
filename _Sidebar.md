@@ -14,7 +14,7 @@
 * [SCANsat Resource Settings][settings]
 * [SCANsat Resource Scanning][resource]
 
-**Localization**
+**Configuration**
 
 * [SCANsat Localization File][localization]
 
