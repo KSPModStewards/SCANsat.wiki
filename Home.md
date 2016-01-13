@@ -21,10 +21,12 @@ Welcome to the SCANsat wiki, basic information on scanning methods and resource 
 * [SCANsat Resource Scanning][resource]
 
 
-### Localization
+### Configuration
 -------------------------------------
 
 * [SCANsat Localization File][localization]
+
+* [Custom SCANsat Resource Scanners][custom-resource]
 
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
@@ -35,3 +37,4 @@ Welcome to the SCANsat wiki, basic information on scanning methods and resource 
 [settings]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Settings
 [resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Scanning
 [localization]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Localization-File
+[custom-resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Custom-Resource_Scanners
