@@ -17,6 +17,7 @@
 **Configuration**
 
 * [SCANsat Localization File][localization]
+* [Custom SCANsat Resource Scanners][custom-resource]
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [basic]: https://github.com/S-C-A-N/SCANsat/wiki/Basic-SCANsat-Scans
@@ -26,3 +27,4 @@
 [settings]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Settings
 [resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Scanning
 [localization]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Localization-File
+[custom-resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Custom-Resource-Scanners
