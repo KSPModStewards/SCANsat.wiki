@@ -13,11 +13,11 @@ Included in the GameData/SCANsat/Resources folder is a file called SCANresource.
 
 The config layout is as below:
 
-    SCANSAT_SENSOR
-    {
-	 name = Ore
-	 SCANtype = 256 //2^8
-    }
+     SCANSAT_SENSOR
+     {
+          name = Ore
+          SCANtype = 256 //2^8
+     }
 
 There are only two values required to define a SCANsat resource.
 * Name: This field must match the name of a planetary resource created using the stock resource configs (creating such definitions will not be covered here)
@@ -40,17 +40,19 @@ The GameData/SCANsat/MM_Parts folder has a file called SCANsat_Resource_Scanner.
 There are two Part Modules that need to be added for full SCANsat functionality.
 
      @PART[OrbitalScanner]:FOR[SCANsat]
-        MODULE
-	{
-		name = ModuleSCANresourceScanner
-		sensorType = 256
-		fov = 3
-		min_alt = 10000
-		max_alt = 500000
-		best_alt = 150000
-		scanName = Ore Scan
-		power = 0.4
-	}
+     {
+          MODULE
+          {
+               name = ModuleSCANresourceScanner
+               sensorType = 256
+               fov = 3
+               min_alt = 10000
+               max_alt = 500000
+               best_alt = 150000
+               scanName = Ore Scan
+               power = 0.4
+          }
+     }
 
 This module adds the actual scanning function to an existing part. The same module could be added directly to a part's config file without using the Module Manager section.
 
@@ -67,25 +69,25 @@ That config would look like (this would add a Metallic Ore scan to the default O
 
       @PART[OrbitalScanner]:AFTER[SCANsat]
       {
-	   @MODULE[ModuleSCANresourceScanner]
-	     {
+           @MODULE[ModuleSCANresourceScanner]
+           {
                 @sensorType = 384
-          }
+           }
       }
 
 You might also want to change the scanName field.
 
 The other required Part Module is the resource display module:
 
-    @PART[OrbitalScanner]:FOR[SCANsat]
-    {
-	MODULE
-	{
-		name = SCANresourceDisplay
-		sensorType = 256
-		ResourceName = Ore
-	}
-    }
+     @PART[OrbitalScanner]:FOR[SCANsat]
+     {
+          MODULE
+          {
+               name = SCANresourceDisplay
+               sensorType = 256
+               ResourceName = Ore
+          }
+     }
 
 The rules about the ResourceName and sensorType fields matching the SCANSAT_SENSOR config are the same as above. The only difference here is that you can't combine modules, each resource requires a separate module on each part. The purpose of this module is only for displaying the resource concentration at your vessel's current location in the part's right-click menu. It doesn't affect standard SCANsat scanning methods.
 
