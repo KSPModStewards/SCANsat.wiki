@@ -28,7 +28,7 @@ Additionally, there are several SCANtype values reserved for internal use that a
 #### [:top:][top] Creating New Resource Definition
 ----------------------------------
 
-Adding a new resource for SCANsat to recognize is as simple as adding a new config node with that resource's name (this must match exactly) and a valid SCANtype number. As long as a stock, planetary (oceanic, atmospheric, and interplanetary resources are not supported by SCANsat) resource is located when KSP starts up SCANsat will accept the new definition.
+Adding a new resource for SCANsat to recognize is as simple as adding a new SCANSAT_SENSOR config node with that resource's name (this must match exactly) and a valid SCANtype number. As long as a stock, planetary (oceanic, atmospheric, and interplanetary resources are not supported by SCANsat) resource is located when KSP starts up SCANsat will accept the new definition.
 
 #### [:top:][top] Adding New Resource Scanner Modules
 ----------------------------------
