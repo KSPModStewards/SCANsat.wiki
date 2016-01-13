@@ -6,6 +6,7 @@
      * [SCANsat Resource Config][1]
      * [Creating New Resource Definition][2]
      * [Adding New Resource Scanner Modules][3]
+     * [Editing Resource Properties][4]
 
 #### [:top:][top] SCANsat Resource Config
 ----------------------------------
@@ -92,8 +93,12 @@ The other required Part Module is the resource display module:
 
 The rules about the ResourceName and sensorType fields matching the SCANSAT_SENSOR config are the same as above. The only difference here is that you can't combine modules, each resource requires a separate module on each part. The purpose of this module is only for displaying the resource concentration at your vessel's current location in the part's right-click menu. It doesn't affect standard SCANsat scanning methods.
 
+#### [:top:][top] Editing Resource Properties
+--------------------------------------
+
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [top]: #contents
 [1]: #top-scansat-resource-config
 [2]: #top-creating-new-resource-definition
 [3]: #top-adding-new-resource-scanner-modules
+[4]: #top-editing-resource-properties
