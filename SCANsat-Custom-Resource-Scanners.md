@@ -3,7 +3,7 @@
 * [Home][home]
 
 * [SCANsat Resource Config][1]
-* [Creating New Resource Definition[2]
+* [Creating New Resource Definition][2]
 * [Adding New Resource Scanner Modules][3]
 
 #### [:top:][top] SCANsat Resource Config
