@@ -67,8 +67,8 @@ That config would look like (this would add a Metallic Ore scan to the default O
 
       @PART[OrbitalScanner]:AFTER[SCANsat]
       {
-	  @MODULE[ModuleSCANresourceScanner]
-	  {
+	   @MODULE[ModuleSCANresourceScanner]
+	     {
                 @sensorType = 384
           }
       }
