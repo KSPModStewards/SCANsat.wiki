@@ -37,4 +37,4 @@ Welcome to the SCANsat wiki, basic information on scanning methods and resource 
 [settings]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Settings
 [resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Scanning
 [localization]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Localization-File
-[custom-resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Custom-Resource_Scanners
+[custom-resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Custom-Resource-Scanners
