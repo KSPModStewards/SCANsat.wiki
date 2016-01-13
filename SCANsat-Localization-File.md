@@ -40,7 +40,7 @@ The config file uses the following layout:
 
 #### [:top:][top] Adding Translations
 
-Multiple Language_Packs can be added by copying and pasting a new Item {} node. 
+Multiple Language_Packs can be added by copying and pasting a new Item {} node, then filling out all of the fields with the translated values. Such a pack could be added to the game by manually adding a new node to the existing file, replacing the existing file, or using Module Manager. But the preferred method is to send such translations to me and I will include them in the file; users can then select a translation by setting the default pack to activePack = false, and setting the desire pack to activePack = true.
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [top]: #contents
