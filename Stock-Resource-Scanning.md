@@ -23,14 +23,14 @@ Planetary resources use a biome-based distribution model.
       * That value remains consistent across all instances of that biome on any planet
       * Within each biome resource concentration can vary in a procedural manner
 * Generally, the resource concentration variance within a biome is relatively small
-* The variance between biomes can vary significantly depending on the global minimum and maximum resource concentration values.
+* The concentration difference between biomes can vary significantly depending on the global minimum and maximum resource concentration values.
 
 The resource distribution model progresses from global, to planetary, to biome-specific values. Each level specifies minimum and maximum resource concentrations, along with a few other values.
 * Global Resource: This setting specifies resource distribution for any planet and biome not given a specific definition; these are the default values
 	* Resources can be given a certain chance to appear on any given planet; anything less than 100 means that the resource might not appear on some planets
 	* The amount the resource concentrations can vary from one biome to another and within each biome can also be controlled
 * Planetary Resource: This setting specifies resource distribution for one specific planet; it can be used, for instance, to not allow any Ore on Jool
-* Biome Resource: This is the most specific setting; it specifies resource distribution within a one biome on the specified planet; it is used to set the Ore concentration to 0% on Kerbin's oceans
+* Biome Resource: This is the most specific setting; it specifies resource distribution within one biome on the specified planet; it is used to set the Ore concentration to 0% on Kerbin's oceans, for instance
 
 In general, without changing the stock resource configuration, most planets will end up with a few biomes that have no Ore, while others have varying concentrations.
 
