@@ -100,4 +100,4 @@ Several map quality settings are available at the bottom of the window.
 [2]: #top-other-settings
 [2a]: #top-resource-data-resets
 [2b]: #top-map-quality
-[settings]: http://i.imgur.com/K786dH1.png
+[settings]: http://i.imgur.com/hgZFXIO.png
