@@ -82,7 +82,7 @@ Several map quality settings are available at the bottom of the window.
 
 * Interpolation: This value can be lowered to increase the accuracy of the SCANsat planetary overlay and big map resource overlay
 * Map Height: This value can be raised to increase the accuracy and quality of the SCANsat planetary overlay and big map resource overlay
-* Coverage Transparency: This value can be raised to give areas of the planet that have been scanned, but don't have resource deposits above the cutoff level a grey, semi-transparent grey color in the planetary overlay; this help when determining how much of the planet has been scanned
+* Coverage Transparency: This value can be raised to give areas of the planet that have been scanned, but don't have resource deposits above the cutoff level a semi-transparent grey color in the planetary overlay; this help when determining how much of the planet has been scanned
 * Biome Map Height: This controls the map size of the planetary biome overlay
 
 
