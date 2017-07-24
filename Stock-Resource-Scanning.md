@@ -20,8 +20,8 @@ Before going on with resource prospecting it's worth noting how resource distrib
 
 Planetary resources use a biome-based distribution model. 
 * Each biome is assigned an average resource concentration value
-      * That value remains consistent across all instances of that biome on any planet
-      * Within each biome resource concentration can vary in a procedural manner
+  * That value remains consistent across all instances of that biome on any planet
+  * Within each biome resource concentration can vary in a procedural manner
 * Generally, the resource concentration variance within a biome is relatively small
 * The concentration difference between biomes can vary significantly depending on the global minimum and maximum resource concentration values.
 
