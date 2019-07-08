@@ -8,7 +8,6 @@
     * [Planetary Overlay][1c]
     * [Instruments Window][1d]
     * [Resource Readouts][1e]
-    * [Hi-Def Window][1f]
 
 
 #### [:top:][top] SCANsat Tools
@@ -46,12 +45,6 @@ The instruments window provides readouts for all of the data that can be collect
 
 If the **Disable Stock Scanning** function is selected, the resource readouts in the right-click context menu for all resource scanners will be replaced by a SCANsat module. This module requires that the current location be scanned by SCANsat sensors before giving a resource concentration value.
 
-##### [:top:][top] SCANsat Hi-Def Window
-
-> ![][hi-def]
-
-If the **Disable Stock Scanning** function is selected, the high-resolution map found in the right-click context menu of the M4435 Narrow-Band Scanner will be replaced by this map. It functions as a cross-over between the standard SCANsat zoom window, and the stock high-resolution map. It will show a low-quality terrain map (regardless of SCANsat terrain scanning coverage) and a resource concentration overlay for a small area. The map can only show the area centered on the current vessel and has limited zoom in and out functions. It also can't display high-resolution terrain data, biome maps, or slope maps like the standard SCANsat zoom map.
-
 
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
@@ -61,10 +54,8 @@ If the **Disable Stock Scanning** function is selected, the high-resolution map 
 [1c]: #top-scansat-planetary-overlay
 [1d]: #top-scansat-instruments-window
 [1e]: #top-scansat-resource-readouts
-[1f]: #top-scansat-hi-def-window
 [big-map]: http://i.imgur.com/aPLDryt.png
 [zoom-map]: http://i.imgur.com/leAICjY.png
 [overlay]: http://i.imgur.com/gFRYYTX.png
 [instruments]: http://i.imgur.com/9SBxAQl.png
 [readouts]: http://i.imgur.com/yl41W9x.png
-[hi-def]: http://i.imgur.com/Ohpklrv.png
