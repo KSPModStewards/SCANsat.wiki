@@ -48,9 +48,8 @@ When disabled none of these restrictions are in place.
 This is the most far reaching option. When toggled on several stock functions are affected.
 
 * The scanning functions of the M700 Survey Scanner and the M4435 Narrow-Band Scanner are disabled
-      * This prevents using the stock orbital scan (and subsequently the stock planetary overlays, as long as you haven't already scanned the planet)
-      * The narrow-band scanner's high-resolution map is no longer available
-      * The resource abundance displays in the right-click context menu of the narrow-band scanner and surface scanning module are replaced by SCANsat modules; these require that an area be scanned from orbit before showing any values
+    * This prevents using the stock orbital scan (and subsequently the stock planetary overlays, as long as you haven't already scanned the planet)
+    * The resource abundance displays in the right-click context menu of the narrow-band scanner and surface scanning module are replaced by SCANsat modules; these require that an area be scanned from orbit before showing any values
 * The ground truthing function of the surface scanning module is unaffected
 
 ##### [:top:][top] Stock Scan Threshold
