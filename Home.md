@@ -28,6 +28,7 @@ Welcome to the SCANsat wiki, basic information on scanning methods and resource 
 
 * [Custom SCANsat Resource Scanners][custom-resource]
 
+* [Planet Pack Configuration][texture-configs]
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [basic]: https://github.com/S-C-A-N/SCANsat/wiki/Basic-SCANsat-Scans
@@ -38,3 +39,4 @@ Welcome to the SCANsat wiki, basic information on scanning methods and resource 
 [resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Resource-Scanning
 [localization]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Localization-File
 [custom-resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Custom-Resource-Scanners
+[texture-configs]: https://github.com/KSPModStewards/SCANsat/wiki/SCANsat-Planet-Pack-Config-Files
