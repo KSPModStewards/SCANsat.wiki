@@ -19,6 +19,7 @@
 * [SCANsat Localization File][localization]
 * [Custom SCANsat Resource Scanners][custom-resource]
 * [Planet Pack Configuration][texture-configs]
+* [RP-1 Integration Roadmap (WIP)][rp1-integration]
 
 [home]: https://github.com/S-C-A-N/SCANsat/wiki
 [basic]: https://github.com/S-C-A-N/SCANsat/wiki/Basic-SCANsat-Scans
@@ -30,3 +31,4 @@
 [localization]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Localization-File
 [custom-resource]: https://github.com/S-C-A-N/SCANsat/wiki/SCANsat-Custom-Resource-Scanners
 [texture-configs]: https://github.com/KSPModStewards/SCANsat/wiki/SCANsat-Planet-Pack-Config-Files
+[rp1-integration]: https://github.com/KSPModStewards/SCANsat/wiki/SCANsat-RP%E2%80%901-Integration-Roadmap-(WIP)
